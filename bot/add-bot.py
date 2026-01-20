@@ -312,7 +312,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     menu_text = """🏠 **Главное меню**
 
-🔗 **Сайт:** http://185.233.200.17/
+🔗 **Сайт:** http://185.233.200.17:8002/
 
 Выберите действие:"""
 
