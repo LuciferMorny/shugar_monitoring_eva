@@ -1,0 +1,16 @@
+
+services:
+  shugar-monitor:
+    build: .
+    container_name: shugar_monitoring
+    ports:
+      - "8080:80"
+    volumes:
+      - ./график_сахара.html:/var/www/html/sugar-monitor/index.html
+      - ./data.json:/app/data.json
+      - ./статистика.json:/app/статистика.json
+      - ./bot:/app/bot
+      - ./logs:/app/logs
+    environment:
+      - TZ=Europe/Moscow
+    restart: unless-stopped

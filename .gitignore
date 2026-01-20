@@ -1,0 +1,26 @@
+# Секретные данные
+config/credentials.json
+*.json
+!requirements.txt
+
+# Данные и кэш
+data/
+output/
+logs/
+*.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Временные файлы
+.monitor_daemon.pid
+.last_update_state
+
+# OS
+.DS_Store
+Thumbs.db
